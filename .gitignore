@@ -1,0 +1,30 @@
+# Secrets / local config
+.env
+.env.*
+!.env.example
+*.pass
+rclone.conf
+credstore*/
+
+# Vendored binaries and run artifacts
+bin/
+artifacts/
+*.log
+*.db
+*.sqlite
+*.sqlite3
+
+# Backups of edited scripts
+*.bak
+*.before-*
+*-backup-*
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# OS
+.DS_Store
+._*
